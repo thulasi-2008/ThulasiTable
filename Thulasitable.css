@@ -1,0 +1,219 @@
+/* Logo */
+.food-munch-logo {
+    width: 80px;
+    height: 70px;
+}
+
+/* Scrolling text */
+.scrolling-text {
+    font-size: 40px;
+    color: blue;
+    font-weight: 400;
+    font-family: "Lucida Handwriting", cursive;
+}
+
+/* Carousel */
+.carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Mobile responsive design */
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 220px;
+        object-fit: contain;
+    }
+
+    .scrolling-text {
+        font-size: 18px;
+    }
+
+    .food-munch-logo {
+        width: 55px;
+        height: 50px;
+    }
+}
+
+/* Follow Us Section */
+.follow-us-section {
+    background-color: #fff8f0;
+    padding: 60px 20px;
+}
+
+.follow-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+.follow-description {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.social-card {
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    background: white;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.social-card:hover {
+    transform: translateY(-8px);
+    text-decoration: none;
+    color: #333;
+}
+
+.social-card i {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.instagram i {
+    color: #E1306C;
+}
+
+.linkedin i {
+    color: #0A66C2;
+}
+
+.social-card h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.social-card p {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.social-card span {
+    font-size: 14px;
+    color: #777;
+}
+
+@media (max-width: 576px) {
+    .follow-title {
+        font-size: 28px;
+    }
+
+    .social-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* Delivery & Payments Section */
+
+.delivery-payment-section {
+    background-color: #fff8f0;
+    padding: 60px 20px;
+}
+
+.delivery-main-heading {
+    color: #8b4513;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.delivery-main-description {
+    color: #666;
+    font-size: 17px;
+}
+
+.delivery-sub-heading {
+    color: #8b4513;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.delivery-card,
+.payment-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    min-height: 220px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.delivery-card:hover,
+.payment-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.delivery-icon {
+    font-size: 42px;
+    color: #e67e22;
+    margin-bottom: 18px;
+}
+
+.payment-icon {
+    font-size: 42px;
+    color: #a0522d;
+    margin-bottom: 18px;
+}
+
+.delivery-card h4,
+.payment-card h4 {
+    color: #8b4513;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.delivery-card p,
+.payment-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.delivery-note {
+    color: #a0522d;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@media (max-width: 576px) {
+    .delivery-main-heading {
+        font-size: 28px;
+    }
+
+    .delivery-sub-heading {
+        font-size: 23px;
+    }
+
+    .delivery-card,
+    .payment-card {
+        min-height: 190px;
+        padding: 25px 15px;
+    }
+}
